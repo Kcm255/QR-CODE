@@ -1,0 +1,8 @@
+{
+    "total_images": 21,
+    "proper_images": 11,
+    "malicious_images": 10,
+    "valid_structural": 21,
+    "halftone_detected": 0,
+    "average_halftone_confidence": 1984.929454938445
+}

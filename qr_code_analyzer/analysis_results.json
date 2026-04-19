@@ -1,0 +1,233 @@
+[
+    {
+        "filename": "benign_0.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1990.9690798837084,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_100.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1995.1588436163163,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_1000.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1991.6132343338938,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10002.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1953.5626616087834,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10005.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1974.84863589411,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10007.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1989.0895113773252,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_1001.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1974.1913710162107,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10011.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1979.459196203015,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10020.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1968.9806991858532,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10021.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1946.4042892795728,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "benign_10022.png",
+        "label": "proper",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 2000.2084817495722,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316254.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1991.3773505071154,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316257.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1979.5674491679795,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316260.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1978.513900158109,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316263.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1984.4787822461285,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316267.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1999.9802823500129,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316269.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 2005.839618404728,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316272.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1984.820660254667,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316274.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1995.7838176488117,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316279.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1998.6805799915558,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    },
+    {
+        "filename": "malicious_316281.png",
+        "label": "malicious",
+        "denoising_method": "gaussian",
+        "halftone_result": "no_halftone",
+        "halftone_confidence": 1999.9901088298689,
+        "structural_result": "valid",
+        "issues": [
+            "Incomplete QR code boundary detected"
+        ]
+    }
+]

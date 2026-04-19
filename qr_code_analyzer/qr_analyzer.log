@@ -1,0 +1,416 @@
+2026-04-09 23:30:33,517 - QRCodeAnalyzer - INFO - Starting QR Code Analysis System
+2026-04-09 23:30:33,591 - QRCodeAnalyzer - INFO - Loaded proper image: benign_0.png
+2026-04-09 23:30:33,631 - QRCodeAnalyzer - INFO - Loaded proper image: benign_100.png
+2026-04-09 23:30:33,677 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1000.png
+2026-04-09 23:30:33,726 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10002.png
+2026-04-09 23:30:33,766 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10005.png
+2026-04-09 23:30:33,810 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10007.png
+2026-04-09 23:30:33,851 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1001.png
+2026-04-09 23:30:33,913 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10011.png
+2026-04-09 23:30:33,959 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10020.png
+2026-04-09 23:30:34,011 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10021.png
+2026-04-09 23:30:34,061 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10022.png
+2026-04-09 23:30:34,116 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316254.png
+2026-04-09 23:30:34,159 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316257.png
+2026-04-09 23:30:34,203 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316260.png
+2026-04-09 23:30:34,251 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316263.png
+2026-04-09 23:30:34,304 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316267.png
+2026-04-09 23:30:34,348 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316269.png
+2026-04-09 23:30:34,394 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316272.png
+2026-04-09 23:30:34,436 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316274.png
+2026-04-09 23:30:34,480 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316279.png
+2026-04-09 23:30:34,524 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316281.png
+2026-04-09 23:30:34,526 - QRCodeAnalyzer - INFO - Total images loaded: 21
+2026-04-09 23:30:34,526 - QRCodeAnalyzer - INFO - Analyzing image: benign_0.png
+2026-04-09 23:30:35,512 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_0.png
+2026-04-09 23:30:35,553 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_0.png
+2026-04-09 23:30:43,301 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_0.png.png
+2026-04-09 23:30:43,305 - QRCodeAnalyzer - INFO - Completed analysis for benign_0.png
+2026-04-09 23:30:43,306 - QRCodeAnalyzer - INFO - Analyzing image: benign_100.png
+2026-04-09 23:30:43,512 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_100.png
+2026-04-09 23:30:43,529 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_100.png
+2026-04-09 23:30:44,961 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_100.png.png
+2026-04-09 23:30:44,963 - QRCodeAnalyzer - INFO - Completed analysis for benign_100.png
+2026-04-09 23:30:44,964 - QRCodeAnalyzer - INFO - Analyzing image: benign_1000.png
+2026-04-09 23:30:45,153 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1000.png
+2026-04-09 23:30:45,173 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1000.png
+2026-04-09 23:30:46,731 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1000.png.png
+2026-04-09 23:30:46,732 - QRCodeAnalyzer - INFO - Completed analysis for benign_1000.png
+2026-04-09 23:30:46,734 - QRCodeAnalyzer - INFO - Analyzing image: benign_10002.png
+2026-04-09 23:30:47,003 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10002.png
+2026-04-09 23:30:47,037 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10002.png
+2026-04-09 23:30:48,796 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10002.png.png
+2026-04-09 23:30:48,797 - QRCodeAnalyzer - INFO - Completed analysis for benign_10002.png
+2026-04-09 23:30:48,798 - QRCodeAnalyzer - INFO - Analyzing image: benign_10005.png
+2026-04-09 23:30:48,958 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10005.png
+2026-04-09 23:30:48,976 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10005.png
+2026-04-09 23:30:50,346 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10005.png.png
+2026-04-09 23:30:50,350 - QRCodeAnalyzer - INFO - Completed analysis for benign_10005.png
+2026-04-09 23:30:50,351 - QRCodeAnalyzer - INFO - Analyzing image: benign_10007.png
+2026-04-09 23:30:50,559 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10007.png
+2026-04-09 23:30:50,580 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10007.png
+2026-04-09 23:30:51,770 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10007.png.png
+2026-04-09 23:30:51,775 - QRCodeAnalyzer - INFO - Completed analysis for benign_10007.png
+2026-04-09 23:30:51,776 - QRCodeAnalyzer - INFO - Analyzing image: benign_1001.png
+2026-04-09 23:30:51,977 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1001.png
+2026-04-09 23:30:51,996 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1001.png
+2026-04-09 23:30:54,477 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1001.png.png
+2026-04-09 23:30:54,490 - QRCodeAnalyzer - INFO - Completed analysis for benign_1001.png
+2026-04-09 23:30:54,494 - QRCodeAnalyzer - INFO - Analyzing image: benign_10011.png
+2026-04-09 23:30:54,783 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10011.png
+2026-04-09 23:30:54,839 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10011.png
+2026-04-09 23:30:56,740 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10011.png.png
+2026-04-09 23:30:56,743 - QRCodeAnalyzer - INFO - Completed analysis for benign_10011.png
+2026-04-09 23:30:56,744 - QRCodeAnalyzer - INFO - Analyzing image: benign_10020.png
+2026-04-09 23:30:56,920 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10020.png
+2026-04-09 23:30:56,943 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10020.png
+2026-04-09 23:30:58,138 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10020.png.png
+2026-04-09 23:30:58,142 - QRCodeAnalyzer - INFO - Completed analysis for benign_10020.png
+2026-04-09 23:30:58,144 - QRCodeAnalyzer - INFO - Analyzing image: benign_10021.png
+2026-04-09 23:30:58,297 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10021.png
+2026-04-09 23:30:58,313 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10021.png
+2026-04-09 23:30:59,202 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10021.png.png
+2026-04-09 23:30:59,206 - QRCodeAnalyzer - INFO - Completed analysis for benign_10021.png
+2026-04-09 23:30:59,209 - QRCodeAnalyzer - INFO - Analyzing image: benign_10022.png
+2026-04-09 23:30:59,461 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10022.png
+2026-04-09 23:30:59,485 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10022.png
+2026-04-09 23:31:00,683 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10022.png.png
+2026-04-09 23:31:00,684 - QRCodeAnalyzer - INFO - Completed analysis for benign_10022.png
+2026-04-09 23:31:00,685 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316254.png
+2026-04-09 23:31:00,851 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316254.png
+2026-04-09 23:31:00,870 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316254.png
+2026-04-09 23:31:02,302 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316254.png.png
+2026-04-09 23:31:02,308 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316254.png
+2026-04-09 23:31:02,309 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316257.png
+2026-04-09 23:31:02,514 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316257.png
+2026-04-09 23:31:02,537 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316257.png
+2026-04-09 23:31:03,993 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316257.png.png
+2026-04-09 23:31:03,995 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316257.png
+2026-04-09 23:31:03,996 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316260.png
+2026-04-09 23:31:04,197 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316260.png
+2026-04-09 23:31:04,219 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316260.png
+2026-04-09 23:31:05,860 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316260.png.png
+2026-04-09 23:31:05,867 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316260.png
+2026-04-09 23:31:05,872 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316263.png
+2026-04-09 23:31:06,173 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316263.png
+2026-04-09 23:31:06,209 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316263.png
+2026-04-09 23:31:08,261 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316263.png.png
+2026-04-09 23:31:08,263 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316263.png
+2026-04-09 23:31:08,265 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316267.png
+2026-04-09 23:31:08,523 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316267.png
+2026-04-09 23:31:08,554 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316267.png
+2026-04-09 23:31:10,040 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316267.png.png
+2026-04-09 23:31:10,044 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316267.png
+2026-04-09 23:31:10,045 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316269.png
+2026-04-09 23:31:10,247 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316269.png
+2026-04-09 23:31:10,278 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316269.png
+2026-04-09 23:31:11,795 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316269.png.png
+2026-04-09 23:31:11,796 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316269.png
+2026-04-09 23:31:11,797 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316272.png
+2026-04-09 23:31:12,091 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316272.png
+2026-04-09 23:31:12,132 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316272.png
+2026-04-09 23:31:14,031 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316272.png.png
+2026-04-09 23:31:14,034 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316272.png
+2026-04-09 23:31:14,035 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316274.png
+2026-04-09 23:31:14,249 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316274.png
+2026-04-09 23:31:14,273 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316274.png
+2026-04-09 23:31:16,011 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316274.png.png
+2026-04-09 23:31:16,016 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316274.png
+2026-04-09 23:31:16,017 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316279.png
+2026-04-09 23:31:16,272 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316279.png
+2026-04-09 23:31:16,291 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316279.png
+2026-04-09 23:31:17,843 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316279.png.png
+2026-04-09 23:31:17,844 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316279.png
+2026-04-09 23:31:17,846 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316281.png
+2026-04-09 23:31:18,248 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316281.png
+2026-04-09 23:31:18,368 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316281.png
+2026-04-09 23:31:20,205 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316281.png.png
+2026-04-09 23:31:20,206 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316281.png
+2026-04-09 23:31:20,215 - QRCodeAnalyzer - INFO - Results saved to C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\analysis_results.json
+2026-04-09 23:31:20,219 - QRCodeAnalyzer - INFO - Analysis complete
+2026-04-09 23:33:48,795 - QRCodeAnalyzer - INFO - Starting QR Code Analysis System
+2026-04-09 23:33:48,830 - QRCodeAnalyzer - INFO - Loaded proper image: benign_0.png
+2026-04-09 23:33:48,837 - QRCodeAnalyzer - INFO - Loaded proper image: benign_100.png
+2026-04-09 23:33:48,843 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1000.png
+2026-04-09 23:33:48,849 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10002.png
+2026-04-09 23:33:48,855 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10005.png
+2026-04-09 23:33:48,860 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10007.png
+2026-04-09 23:33:48,866 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1001.png
+2026-04-09 23:33:48,873 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10011.png
+2026-04-09 23:33:48,882 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10020.png
+2026-04-09 23:33:48,889 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10021.png
+2026-04-09 23:33:48,896 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10022.png
+2026-04-09 23:33:48,902 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316254.png
+2026-04-09 23:33:48,908 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316257.png
+2026-04-09 23:33:48,914 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316260.png
+2026-04-09 23:33:48,920 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316263.png
+2026-04-09 23:33:48,926 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316267.png
+2026-04-09 23:33:48,933 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316269.png
+2026-04-09 23:33:48,939 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316272.png
+2026-04-09 23:33:48,945 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316274.png
+2026-04-09 23:33:48,951 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316279.png
+2026-04-09 23:33:48,958 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316281.png
+2026-04-09 23:33:48,959 - QRCodeAnalyzer - INFO - Total images loaded: 21
+2026-04-09 23:33:48,960 - QRCodeAnalyzer - INFO - Analyzing image: benign_0.png
+2026-04-09 23:33:49,239 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_0.png
+2026-04-09 23:33:49,256 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_0.png
+2026-04-09 23:33:50,938 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_0.png.png
+2026-04-09 23:33:50,940 - QRCodeAnalyzer - INFO - Completed analysis for benign_0.png
+2026-04-09 23:33:50,941 - QRCodeAnalyzer - INFO - Analyzing image: benign_100.png
+2026-04-09 23:33:51,154 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_100.png
+2026-04-09 23:33:51,173 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_100.png
+2026-04-09 23:33:52,813 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_100.png.png
+2026-04-09 23:33:52,817 - QRCodeAnalyzer - INFO - Completed analysis for benign_100.png
+2026-04-09 23:33:52,818 - QRCodeAnalyzer - INFO - Analyzing image: benign_1000.png
+2026-04-09 23:33:53,032 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1000.png
+2026-04-09 23:33:53,062 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1000.png
+2026-04-09 23:33:54,831 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1000.png.png
+2026-04-09 23:33:54,835 - QRCodeAnalyzer - INFO - Completed analysis for benign_1000.png
+2026-04-09 23:33:54,836 - QRCodeAnalyzer - INFO - Analyzing image: benign_10002.png
+2026-04-09 23:33:55,044 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10002.png
+2026-04-09 23:33:55,064 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10002.png
+2026-04-09 23:33:56,263 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10002.png.png
+2026-04-09 23:33:56,264 - QRCodeAnalyzer - INFO - Completed analysis for benign_10002.png
+2026-04-09 23:33:56,265 - QRCodeAnalyzer - INFO - Analyzing image: benign_10005.png
+2026-04-09 23:33:56,412 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10005.png
+2026-04-09 23:33:56,430 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10005.png
+2026-04-09 23:33:57,789 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10005.png.png
+2026-04-09 23:33:57,792 - QRCodeAnalyzer - INFO - Completed analysis for benign_10005.png
+2026-04-09 23:33:57,793 - QRCodeAnalyzer - INFO - Analyzing image: benign_10007.png
+2026-04-09 23:33:58,021 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10007.png
+2026-04-09 23:33:58,051 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10007.png
+2026-04-09 23:33:59,315 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10007.png.png
+2026-04-09 23:33:59,316 - QRCodeAnalyzer - INFO - Completed analysis for benign_10007.png
+2026-04-09 23:33:59,317 - QRCodeAnalyzer - INFO - Analyzing image: benign_1001.png
+2026-04-09 23:33:59,491 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1001.png
+2026-04-09 23:33:59,514 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1001.png
+2026-04-09 23:34:00,574 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1001.png.png
+2026-04-09 23:34:00,576 - QRCodeAnalyzer - INFO - Completed analysis for benign_1001.png
+2026-04-09 23:34:00,576 - QRCodeAnalyzer - INFO - Analyzing image: benign_10011.png
+2026-04-09 23:34:00,725 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10011.png
+2026-04-09 23:34:00,746 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10011.png
+2026-04-09 23:34:02,083 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10011.png.png
+2026-04-09 23:34:02,087 - QRCodeAnalyzer - INFO - Completed analysis for benign_10011.png
+2026-04-09 23:34:02,088 - QRCodeAnalyzer - INFO - Analyzing image: benign_10020.png
+2026-04-09 23:34:02,302 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10020.png
+2026-04-09 23:34:02,322 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10020.png
+2026-04-09 23:34:04,100 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10020.png.png
+2026-04-09 23:34:04,104 - QRCodeAnalyzer - INFO - Completed analysis for benign_10020.png
+2026-04-09 23:34:04,106 - QRCodeAnalyzer - INFO - Analyzing image: benign_10021.png
+2026-04-09 23:34:04,353 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10021.png
+2026-04-09 23:34:04,378 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10021.png
+2026-04-09 23:34:05,729 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10021.png.png
+2026-04-09 23:34:05,730 - QRCodeAnalyzer - INFO - Completed analysis for benign_10021.png
+2026-04-09 23:34:05,731 - QRCodeAnalyzer - INFO - Analyzing image: benign_10022.png
+2026-04-09 23:34:05,895 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10022.png
+2026-04-09 23:34:05,913 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10022.png
+2026-04-09 23:34:06,970 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10022.png.png
+2026-04-09 23:34:06,971 - QRCodeAnalyzer - INFO - Completed analysis for benign_10022.png
+2026-04-09 23:34:06,972 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316254.png
+2026-04-09 23:34:07,117 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316254.png
+2026-04-09 23:34:07,134 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316254.png
+2026-04-09 23:34:08,080 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316254.png.png
+2026-04-09 23:34:08,081 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316254.png
+2026-04-09 23:34:08,082 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316257.png
+2026-04-09 23:34:08,230 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316257.png
+2026-04-09 23:34:08,252 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316257.png
+2026-04-09 23:34:09,468 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316257.png.png
+2026-04-09 23:34:09,473 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316257.png
+2026-04-09 23:34:09,474 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316260.png
+2026-04-09 23:34:09,669 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316260.png
+2026-04-09 23:34:09,687 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316260.png
+2026-04-09 23:34:10,737 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316260.png.png
+2026-04-09 23:34:10,740 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316260.png
+2026-04-09 23:34:10,741 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316263.png
+2026-04-09 23:34:10,922 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316263.png
+2026-04-09 23:34:10,940 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316263.png
+2026-04-09 23:34:11,833 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316263.png.png
+2026-04-09 23:34:11,837 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316263.png
+2026-04-09 23:34:11,838 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316267.png
+2026-04-09 23:34:11,992 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316267.png
+2026-04-09 23:34:12,010 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316267.png
+2026-04-09 23:34:12,989 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316267.png.png
+2026-04-09 23:34:12,992 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316267.png
+2026-04-09 23:34:12,993 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316269.png
+2026-04-09 23:34:13,163 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316269.png
+2026-04-09 23:34:13,183 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316269.png
+2026-04-09 23:34:14,313 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316269.png.png
+2026-04-09 23:34:14,315 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316269.png
+2026-04-09 23:34:14,315 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316272.png
+2026-04-09 23:34:14,465 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316272.png
+2026-04-09 23:34:14,483 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316272.png
+2026-04-09 23:34:15,408 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316272.png.png
+2026-04-09 23:34:15,409 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316272.png
+2026-04-09 23:34:15,410 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316274.png
+2026-04-09 23:34:15,555 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316274.png
+2026-04-09 23:34:15,574 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316274.png
+2026-04-09 23:34:16,509 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316274.png.png
+2026-04-09 23:34:16,510 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316274.png
+2026-04-09 23:34:16,511 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316279.png
+2026-04-09 23:34:16,657 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316279.png
+2026-04-09 23:34:16,677 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316279.png
+2026-04-09 23:34:17,616 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316279.png.png
+2026-04-09 23:34:17,618 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316279.png
+2026-04-09 23:34:17,618 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316281.png
+2026-04-09 23:34:17,764 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316281.png
+2026-04-09 23:34:17,783 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316281.png
+2026-04-09 23:34:18,787 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316281.png.png
+2026-04-09 23:34:18,788 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316281.png
+2026-04-09 23:34:18,793 - QRCodeAnalyzer - INFO - Results saved to C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\analysis_results.json
+2026-04-09 23:34:18,799 - QRCodeAnalyzer - INFO - Summary saved to C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\analysis_summary.json
+2026-04-09 23:34:18,800 - QRCodeAnalyzer - INFO - Analysis complete
+2026-04-16 12:23:11,960 - QRCodeAnalyzer - INFO - Starting QR Code Analysis System
+2026-04-16 12:23:12,042 - QRCodeAnalyzer - INFO - Loaded proper image: benign_0.png
+2026-04-16 12:23:12,082 - QRCodeAnalyzer - INFO - Loaded proper image: benign_100.png
+2026-04-16 12:23:12,121 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1000.png
+2026-04-16 12:23:12,163 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10002.png
+2026-04-16 12:23:12,204 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10005.png
+2026-04-16 12:23:12,244 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10007.png
+2026-04-16 12:23:12,283 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1001.png
+2026-04-16 12:23:12,326 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10011.png
+2026-04-16 12:23:12,368 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10020.png
+2026-04-16 12:23:12,409 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10021.png
+2026-04-16 12:23:12,447 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10022.png
+2026-04-16 12:23:12,487 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316254.png
+2026-04-16 12:23:12,527 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316257.png
+2026-04-16 12:23:12,565 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316260.png
+2026-04-16 12:23:12,606 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316263.png
+2026-04-16 12:23:12,646 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316267.png
+2026-04-16 12:23:12,685 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316269.png
+2026-04-16 12:23:12,729 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316272.png
+2026-04-16 12:23:12,767 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316274.png
+2026-04-16 12:23:12,804 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316279.png
+2026-04-16 12:23:12,839 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316281.png
+2026-04-16 12:23:12,840 - QRCodeAnalyzer - INFO - Total images loaded: 21
+2026-04-16 12:23:12,842 - QRCodeAnalyzer - INFO - Analyzing image: benign_0.png
+2026-04-16 12:23:36,630 - QRCodeAnalyzer - INFO - Starting QR Code Analysis System
+2026-04-16 12:23:36,636 - QRCodeAnalyzer - INFO - Loaded proper image: benign_0.png
+2026-04-16 12:23:36,640 - QRCodeAnalyzer - INFO - Loaded proper image: benign_100.png
+2026-04-16 12:23:36,645 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1000.png
+2026-04-16 12:23:36,650 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10002.png
+2026-04-16 12:23:36,655 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10005.png
+2026-04-16 12:23:36,660 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10007.png
+2026-04-16 12:23:36,664 - QRCodeAnalyzer - INFO - Loaded proper image: benign_1001.png
+2026-04-16 12:23:36,670 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10011.png
+2026-04-16 12:23:36,675 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10020.png
+2026-04-16 12:23:36,680 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10021.png
+2026-04-16 12:23:36,685 - QRCodeAnalyzer - INFO - Loaded proper image: benign_10022.png
+2026-04-16 12:23:36,690 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316254.png
+2026-04-16 12:23:36,695 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316257.png
+2026-04-16 12:23:36,700 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316260.png
+2026-04-16 12:23:36,705 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316263.png
+2026-04-16 12:23:36,710 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316267.png
+2026-04-16 12:23:36,716 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316269.png
+2026-04-16 12:23:36,723 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316272.png
+2026-04-16 12:23:36,731 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316274.png
+2026-04-16 12:23:36,737 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316279.png
+2026-04-16 12:23:36,742 - QRCodeAnalyzer - INFO - Loaded malicious image: malicious_316281.png
+2026-04-16 12:23:36,743 - QRCodeAnalyzer - INFO - Total images loaded: 21
+2026-04-16 12:23:36,744 - QRCodeAnalyzer - INFO - Analyzing image: benign_0.png
+2026-04-16 12:23:36,939 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_0.png
+2026-04-16 12:23:36,961 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_0.png
+2026-04-16 12:23:42,420 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_0.png.png
+2026-04-16 12:23:42,424 - QRCodeAnalyzer - INFO - Completed analysis for benign_0.png
+2026-04-16 12:23:42,427 - QRCodeAnalyzer - INFO - Analyzing image: benign_100.png
+2026-04-16 12:23:42,652 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_100.png
+2026-04-16 12:23:42,669 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_100.png
+2026-04-16 12:23:43,928 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_100.png.png
+2026-04-16 12:23:43,931 - QRCodeAnalyzer - INFO - Completed analysis for benign_100.png
+2026-04-16 12:23:43,931 - QRCodeAnalyzer - INFO - Analyzing image: benign_1000.png
+2026-04-16 12:23:44,096 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1000.png
+2026-04-16 12:23:44,113 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1000.png
+2026-04-16 12:23:45,360 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1000.png.png
+2026-04-16 12:23:45,362 - QRCodeAnalyzer - INFO - Completed analysis for benign_1000.png
+2026-04-16 12:23:45,362 - QRCodeAnalyzer - INFO - Analyzing image: benign_10002.png
+2026-04-16 12:23:45,587 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10002.png
+2026-04-16 12:23:45,610 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10002.png
+2026-04-16 12:23:46,630 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10002.png.png
+2026-04-16 12:23:46,634 - QRCodeAnalyzer - INFO - Completed analysis for benign_10002.png
+2026-04-16 12:23:46,635 - QRCodeAnalyzer - INFO - Analyzing image: benign_10005.png
+2026-04-16 12:23:46,803 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10005.png
+2026-04-16 12:23:46,824 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10005.png
+2026-04-16 12:23:47,987 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10005.png.png
+2026-04-16 12:23:47,991 - QRCodeAnalyzer - INFO - Completed analysis for benign_10005.png
+2026-04-16 12:23:47,992 - QRCodeAnalyzer - INFO - Analyzing image: benign_10007.png
+2026-04-16 12:23:48,205 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10007.png
+2026-04-16 12:23:48,230 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10007.png
+2026-04-16 12:23:49,363 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10007.png.png
+2026-04-16 12:23:49,364 - QRCodeAnalyzer - INFO - Completed analysis for benign_10007.png
+2026-04-16 12:23:49,365 - QRCodeAnalyzer - INFO - Analyzing image: benign_1001.png
+2026-04-16 12:23:49,523 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_1001.png
+2026-04-16 12:23:49,542 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_1001.png
+2026-04-16 12:23:50,779 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_1001.png.png
+2026-04-16 12:23:50,780 - QRCodeAnalyzer - INFO - Completed analysis for benign_1001.png
+2026-04-16 12:23:50,781 - QRCodeAnalyzer - INFO - Analyzing image: benign_10011.png
+2026-04-16 12:23:50,965 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10011.png
+2026-04-16 12:23:50,991 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10011.png
+2026-04-16 12:23:52,750 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10011.png.png
+2026-04-16 12:23:52,754 - QRCodeAnalyzer - INFO - Completed analysis for benign_10011.png
+2026-04-16 12:23:52,766 - QRCodeAnalyzer - INFO - Analyzing image: benign_10020.png
+2026-04-16 12:23:53,049 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10020.png
+2026-04-16 12:23:53,144 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10020.png
+2026-04-16 12:23:56,094 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10020.png.png
+2026-04-16 12:23:56,095 - QRCodeAnalyzer - INFO - Completed analysis for benign_10020.png
+2026-04-16 12:23:56,103 - QRCodeAnalyzer - INFO - Analyzing image: benign_10021.png
+2026-04-16 12:23:56,391 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10021.png
+2026-04-16 12:23:56,423 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10021.png
+2026-04-16 12:23:57,544 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10021.png.png
+2026-04-16 12:23:57,548 - QRCodeAnalyzer - INFO - Completed analysis for benign_10021.png
+2026-04-16 12:23:57,550 - QRCodeAnalyzer - INFO - Analyzing image: benign_10022.png
+2026-04-16 12:23:57,817 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_benign_10022.png
+2026-04-16 12:23:57,843 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_benign_10022.png
+2026-04-16 12:23:59,319 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_benign_10022.png.png
+2026-04-16 12:23:59,320 - QRCodeAnalyzer - INFO - Completed analysis for benign_10022.png
+2026-04-16 12:23:59,321 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316254.png
+2026-04-16 12:23:59,526 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316254.png
+2026-04-16 12:23:59,553 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316254.png
+2026-04-16 12:24:01,755 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316254.png.png
+2026-04-16 12:24:01,758 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316254.png
+2026-04-16 12:24:01,760 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316257.png
+2026-04-16 12:24:01,977 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316257.png
+2026-04-16 12:24:01,998 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316257.png
+2026-04-16 12:24:03,534 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316257.png.png
+2026-04-16 12:24:03,535 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316257.png
+2026-04-16 12:24:03,536 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316260.png
+2026-04-16 12:24:03,727 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316260.png
+2026-04-16 12:24:03,758 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316260.png
+2026-04-16 12:24:05,204 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316260.png.png
+2026-04-16 12:24:05,208 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316260.png
+2026-04-16 12:24:05,209 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316263.png
+2026-04-16 12:24:05,463 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316263.png
+2026-04-16 12:24:05,492 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316263.png
+2026-04-16 12:24:07,710 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316263.png.png
+2026-04-16 12:24:07,711 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316263.png
+2026-04-16 12:24:07,712 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316267.png
+2026-04-16 12:24:07,927 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316267.png
+2026-04-16 12:24:07,949 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316267.png
+2026-04-16 12:24:09,691 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316267.png.png
+2026-04-16 12:24:09,692 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316267.png
+2026-04-16 12:24:09,693 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316269.png
+2026-04-16 12:24:09,888 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316269.png
+2026-04-16 12:24:09,909 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316269.png
+2026-04-16 12:24:11,479 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316269.png.png
+2026-04-16 12:24:11,483 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316269.png
+2026-04-16 12:24:11,485 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316272.png
+2026-04-16 12:24:11,783 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316272.png
+2026-04-16 12:24:11,874 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316272.png
+2026-04-16 12:24:13,614 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316272.png.png
+2026-04-16 12:24:13,620 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316272.png
+2026-04-16 12:24:13,622 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316274.png
+2026-04-16 12:24:14,005 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316274.png
+2026-04-16 12:24:14,075 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316274.png
+2026-04-16 12:24:16,235 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316274.png.png
+2026-04-16 12:24:16,263 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316274.png
+2026-04-16 12:24:16,297 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316279.png
+2026-04-16 12:24:16,649 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316279.png
+2026-04-16 12:24:16,698 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316279.png
+2026-04-16 12:24:18,531 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316279.png.png
+2026-04-16 12:24:18,535 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316279.png
+2026-04-16 12:24:18,537 - QRCodeAnalyzer - INFO - Analyzing image: malicious_316281.png
+2026-04-16 12:24:18,743 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\original_malicious_316281.png
+2026-04-16 12:24:18,780 - QRCodeAnalyzer - INFO - Saved visualization: C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\visualizations\denoised_malicious_316281.png
+2026-04-16 12:24:20,051 - QRCodeAnalyzer - INFO - Saved FFT plot: fft_malicious_316281.png.png
+2026-04-16 12:24:20,053 - QRCodeAnalyzer - INFO - Completed analysis for malicious_316281.png
+2026-04-16 12:24:20,062 - QRCodeAnalyzer - INFO - Results saved to C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\analysis_results.json
+2026-04-16 12:24:20,068 - QRCodeAnalyzer - INFO - Summary saved to C:\Users\lenovo\OneDrive\Desktop\QR CODE\qr_code_analyzer\analysis_summary.json
+2026-04-16 12:24:20,069 - QRCodeAnalyzer - INFO - Analysis complete
